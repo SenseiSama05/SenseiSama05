@@ -29,6 +29,8 @@ I lead an IT team and build the systems a business runs on — then keep the net
 | **Sandro's PDF Protector** | Password-protects, merges and splits PDFs in the browser; private by design, nothing stored on the server |
 | **Company Intranet** | Announcements, memos, videos and a team calendar, with role-based uploads and a management approval workflow |
 | **Client Information System** | Searches 400,000+ records instantly by name or mobile number, with bulk uploads, audit logs and CSV export |
+| **Issabel Storage Monitor** | Watches call-recording storage on PBX servers with 80% / 90% alerts, drive status and storage trends |
+| **Voxen — AI Calling Workspace** *(in progress)* | Automated reminder calls with a natural Filipino AI voice: CSV upload, list checks, message templates and PBX calling |
 
 👉 Screens and details are on my **[portfolio](https://senseisama05.github.io/portfolio/)**.
 
